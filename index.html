@@ -1,0 +1,515 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Friends Escola de Idiomas | Inglês e Informática em Betim</title>
+<meta name="description" content="Friends Escola de Idiomas e Formação Profissional em Betim/MG. Inglês focado em conversação para adultos, crianças e adolescentes e informática do básico ao avançado. Aulas online e presenciais, manhã, tarde e noite. Matrículas abertas.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800;900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --creme:#FFF8F0; --papel:#FFFDF9; --tinta:#1D2430; --suave:#5B6472;
+  --vermelho:#C8102E; --vermelho-esc:#9E0B24; --marinho:#12355B; --amarelo:#F2C230;
+  --linha:#F0DFD2; --raio:20px;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:'Inter',system-ui,sans-serif;background:var(--creme);color:var(--tinta);line-height:1.6;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1140px;margin:0 auto;padding:0 22px}
+h1,h2,h3{font-family:'Archivo',sans-serif;line-height:1.12;letter-spacing:-.01em}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:.8rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--vermelho)}
+.eyebrow::before{content:"";width:26px;height:3px;border-radius:2px;background:var(--amarelo)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;font-weight:700;font-size:1rem;padding:15px 26px;border-radius:999px;border:0;cursor:pointer;transition:transform .18s ease,box-shadow .18s ease,background .18s ease}
+.btn:hover{transform:translateY(-2px)}
+.btn-wpp{background:#1FA855;color:#fff;box-shadow:0 10px 24px rgba(31,168,85,.28)}
+.btn-wpp:hover{background:#178a45}
+.btn-vermelho{background:var(--vermelho);color:#fff;box-shadow:0 10px 24px rgba(200,16,46,.26)}
+.btn-vermelho:hover{background:var(--vermelho-esc)}
+.btn-claro{background:#fff;color:var(--marinho);border:2px solid var(--linha)}
+.btn-claro:hover{border-color:var(--vermelho);color:var(--vermelho)}
+/* header */
+header{position:sticky;top:0;z-index:50;background:rgba(255,248,240,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--linha)}
+.hd{display:flex;align-items:center;gap:18px;padding-top:12px;padding-bottom:12px}
+.brand{display:flex;align-items:center;gap:12px;min-width:0}
+.brand img{width:46px;height:46px;border-radius:12px;flex:none}
+.brand-txt{line-height:1.15;min-width:0}
+.brand-txt strong{font-family:'Archivo',sans-serif;font-weight:900;font-size:1.18rem;letter-spacing:.02em;display:block}
+.brand-txt span{font-size:.72rem;color:var(--suave);display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+nav{margin-left:auto;display:flex;gap:26px;font-weight:600;font-size:.95rem}
+nav a:hover{color:var(--vermelho)}
+.hd .btn{padding:11px 20px;font-size:.92rem;flex:none}
+.menu-btn{display:none;margin-left:auto;background:#fff;border:2px solid var(--linha);border-radius:999px;padding:9px 18px;font-weight:700;font-family:inherit;cursor:pointer}
+/* hero */
+.hero{padding:64px 0 72px;overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:52px;align-items:center}
+.hero h1{font-size:clamp(2.3rem,5vw,3.6rem);font-weight:900;margin:16px 0 18px}
+.hero h1 .destaque{color:var(--vermelho)}
+.hero h1 .sublinhado{box-shadow:inset 0 -0.32em 0 rgba(242,194,48,.55)}
+.hero p.lead{font-size:1.14rem;color:var(--suave);max-width:34rem}
+.hero-ctas{display:flex;gap:14px;flex-wrap:wrap;margin:30px 0 30px}
+.provas{display:flex;flex-wrap:wrap;gap:10px}
+.prova{background:#fff;border:1px solid var(--linha);border-radius:999px;padding:8px 16px;font-size:.88rem;font-weight:600;display:inline-flex;gap:8px;align-items:center}
+.prova i{width:8px;height:8px;border-radius:50%;background:var(--vermelho);flex:none}
+.hero-logo{position:relative}
+.hero-logo .moldura{border-radius:180px 180px 28px 28px;overflow:hidden;border:6px solid #fff;box-shadow:0 30px 60px rgba(158,11,36,.22);outline:3px solid rgba(242,194,48,.7);outline-offset:10px}
+.hero-logo img{width:100%;height:auto}
+/* faixa */
+.faixa{background:var(--marinho);color:#fff;padding:26px 0}
+.faixa .wrap{display:flex;flex-wrap:wrap;gap:14px 44px;justify-content:center;text-align:center;font-family:'Archivo',sans-serif;font-weight:700;font-size:1.02rem}
+.faixa span b{color:var(--amarelo)}
+/* secoes */
+section{padding:78px 0}
+.sec-head{max-width:42rem;margin-bottom:42px}
+.sec-head h2{font-size:clamp(1.8rem,3.6vw,2.5rem);font-weight:800;margin:14px 0 12px}
+.sec-head p{color:var(--suave);font-size:1.05rem}
+.cards3{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.card{background:var(--papel);border:1px solid var(--linha);border-radius:var(--raio);padding:30px 28px}
+.card .num{font-family:'Archivo',sans-serif;font-weight:900;font-size:1rem;color:#fff;background:var(--vermelho);width:38px;height:38px;border-radius:12px;display:flex;align-items:center;justify-content:center;margin-bottom:18px}
+.card h3{font-size:1.22rem;font-weight:800;margin-bottom:9px}
+.card p{color:var(--suave)}
+/* cursos */
+.cursos{background:#fff;border-top:1px solid var(--linha);border-bottom:1px solid var(--linha)}
+.curso-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.curso{border-radius:26px;padding:38px 34px;color:#fff;position:relative;overflow:hidden}
+.curso.ingles{background:linear-gradient(150deg,#D90429,var(--vermelho-esc))}
+.curso.info{background:linear-gradient(150deg,#1B4A7A,var(--marinho))}
+.curso .tag{display:inline-block;background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.35);padding:5px 14px;border-radius:999px;font-size:.8rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;margin-bottom:18px}
+.curso h3{font-size:2rem;font-weight:900;margin-bottom:12px}
+.curso p{color:rgba(255,255,255,.88);max-width:26rem}
+.curso ul{list-style:none;margin:22px 0 28px;display:grid;gap:11px;font-weight:600}
+.curso li{display:flex;gap:11px;align-items:flex-start}
+.curso li::before{content:"✓";background:var(--amarelo);color:var(--tinta);font-weight:900;width:23px;height:23px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:.8rem;flex:none;margin-top:1px}
+.curso .btn{background:#fff;color:var(--tinta)}
+.curso.ingles .btn{color:var(--vermelho-esc)}
+.curso.info .btn{color:var(--marinho)}
+/* passos */
+.passos{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;counter-reset:passo}
+.passo{background:var(--papel);border:1px solid var(--linha);border-radius:var(--raio);padding:30px 28px}
+.passo .n{font-family:'Archivo',sans-serif;font-size:2.6rem;font-weight:900;color:rgba(200,16,46,.16);line-height:1}
+.passo h3{font-size:1.18rem;font-weight:800;margin:12px 0 8px}
+.passo p{color:var(--suave)}
+/* sobre */
+.sobre{background:#fff;border-top:1px solid var(--linha);border-bottom:1px solid var(--linha)}
+.sobre-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:54px;align-items:center}
+.sobre-logo{border-radius:28px;overflow:hidden;box-shadow:0 24px 48px rgba(158,11,36,.18);border:6px solid var(--creme)}
+.checklist{list-style:none;display:grid;gap:14px;margin:26px 0 32px}
+.checklist li{display:flex;gap:12px;font-weight:600;align-items:flex-start}
+.checklist li::before{content:"✓";background:#1FA855;color:#fff;font-weight:900;width:24px;height:24px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:.82rem;flex:none;margin-top:2px}
+/* diferenciais */
+.dif{background:var(--vermelho);color:#fff}
+.dif .eyebrow{color:#fff}
+.dif .sec-head p{color:rgba(255,255,255,.85)}
+.dif-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+.dif-item{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);border-radius:var(--raio);padding:26px 24px}
+.dif-item h3{font-size:1.12rem;font-weight:800;margin-bottom:8px}
+.dif-item p{color:rgba(255,255,255,.85);font-size:.96rem}
+/* contato */
+.contato-grid{display:grid;grid-template-columns:1fr 1.1fr;gap:54px;align-items:start}
+.info-lista{display:grid;gap:20px;margin-top:30px}
+.info-item{display:flex;gap:15px;align-items:flex-start}
+.info-item .ic{width:44px;height:44px;border-radius:14px;background:#fff;border:1px solid var(--linha);display:flex;align-items:center;justify-content:center;font-size:1.15rem;flex:none}
+.info-item strong{display:block;font-family:'Archivo',sans-serif}
+.info-item span{color:var(--suave)}
+.info-item a{color:var(--vermelho);font-weight:700}
+form{background:#fff;border:1px solid var(--linha);border-radius:26px;padding:34px 32px;box-shadow:0 24px 48px rgba(29,36,48,.07)}
+form h3{font-size:1.45rem;font-weight:800;margin-bottom:6px}
+form .form-sub{color:var(--suave);margin-bottom:24px}
+.campo{margin-bottom:17px}
+.campo label{display:block;font-weight:700;font-size:.92rem;margin-bottom:7px}
+.campo input,.campo select,.campo textarea{width:100%;font-family:inherit;font-size:1rem;padding:13px 15px;border:2px solid var(--linha);border-radius:14px;background:var(--papel);color:var(--tinta)}
+.campo input:focus,.campo select:focus,.campo textarea:focus{outline:none;border-color:var(--vermelho)}
+.campo textarea{resize:vertical;min-height:88px}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+form .btn{width:100%}
+.form-nota{font-size:.85rem;color:var(--suave);text-align:center;margin-top:14px}
+/* cta final */
+.cta-final{background:var(--marinho);color:#fff;text-align:center;padding:76px 0}
+.cta-final h2{font-size:clamp(1.9rem,4vw,2.7rem);font-weight:900;max-width:44rem;margin:0 auto 14px}
+.cta-final p{color:rgba(255,255,255,.85);max-width:36rem;margin:0 auto 32px;font-size:1.06rem}
+footer{background:#0D2745;color:rgba(255,255,255,.78);padding:36px 0;font-size:.92rem}
+footer .wrap{display:flex;flex-wrap:wrap;gap:16px 40px;align-items:center;justify-content:space-between}
+footer strong{color:#fff;font-family:'Archivo',sans-serif}
+footer a:hover{color:var(--amarelo)}
+.float-wpp{position:fixed;right:20px;bottom:20px;z-index:60;background:#1FA855;color:#fff;font-weight:800;padding:14px 22px;border-radius:999px;box-shadow:0 14px 30px rgba(31,168,85,.4);display:inline-flex;gap:9px;align-items:center}
+.float-wpp:hover{background:#178a45}
+/* reveal on scroll */
+.js .reveal,.js .reveal-grupo>*{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s cubic-bezier(.22,.61,.36,1)}
+.js .reveal.visivel,.js .reveal-grupo.visivel>*{opacity:1;transform:none}
+.js .reveal-grupo.visivel>*:nth-child(2){transition-delay:.09s}
+.js .reveal-grupo.visivel>*:nth-child(3){transition-delay:.18s}
+.js .reveal-grupo.visivel>*:nth-child(4){transition-delay:.27s}
+.js .reveal-grupo.visivel>*:nth-child(5){transition-delay:.36s}
+@media (prefers-reduced-motion:reduce){
+  .js .reveal,.js .reveal-grupo>*{opacity:1;transform:none;transition:none}
+  html{scroll-behavior:auto}
+}
+@media (max-width:920px){
+  nav{display:none}
+  .menu-btn{display:block}
+  .hd .btn{display:none}
+  nav.aberto{display:flex;position:absolute;top:100%;left:0;right:0;background:var(--creme);flex-direction:column;gap:0;padding:10px 22px 18px;border-bottom:1px solid var(--linha)}
+  nav.aberto a{padding:12px 0;border-top:1px solid var(--linha)}
+  .hero{padding:44px 0 56px}
+  .hero-grid,.sobre-grid,.contato-grid{grid-template-columns:1fr;gap:40px}
+  .hero-logo{max-width:420px;margin:0 auto;width:100%}
+  .cards3,.passos{grid-template-columns:1fr}
+  .curso-grid{grid-template-columns:1fr}
+  .dif-grid{grid-template-columns:1fr 1fr}
+  section{padding:58px 0}
+  .duo{grid-template-columns:1fr}
+  form{padding:28px 22px}
+}
+@media (max-width:480px){
+  .dif-grid{grid-template-columns:1fr}
+  .brand-txt span{display:none}
+  .hero-ctas .btn{flex:1}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap hd">
+    <a class="brand" href="#inicio" aria-label="Friends Escola de Idiomas">
+      <img src="logo-friends.svg" alt="Logo Friends">
+      <span class="brand-txt"><strong>FRIENDS</strong><span>Escola de Idiomas e Formação Profissional</span></span>
+    </a>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="menuNav">Menu</button>
+    <nav id="menuNav">
+      <a href="#cursos">Cursos</a>
+      <a href="#como-funciona">Como funciona</a>
+      <a href="#sobre">A escola</a>
+      <a href="#contato">Contato</a>
+    </nav>
+    <a class="btn btn-wpp" href="https://wa.me/5531988499314?text=Ol%C3%A1!%20Quero%20saber%20mais%20sobre%20os%20cursos%20da%20Friends." target="_blank" rel="noopener">Falar no WhatsApp</a>
+  </div>
+</header>
+
+<main id="inicio">
+
+  <div class="hero">
+    <div class="wrap hero-grid">
+      <div class="reveal">
+        <span class="eyebrow">Matrículas abertas em Betim</span>
+        <h1>Inglês para <span class="destaque">falar de verdade</span> e informática para <span class="sublinhado">trabalhar melhor</span>.</h1>
+        <p class="lead">Na Friends, você aprende com aulas dinâmicas e eficientes, online ou presencial, no turno que cabe na sua rotina: manhã, tarde ou noite.</p>
+        <div class="hero-ctas">
+          <a class="btn btn-wpp" href="https://wa.me/5531988499314?text=Ol%C3%A1!%20Quero%20fazer%20minha%20matr%C3%ADcula%20na%20Friends." target="_blank" rel="noopener">Quero me matricular</a>
+          <a class="btn btn-claro" href="#cursos">Ver os cursos</a>
+        </div>
+        <div class="provas">
+          <span class="prova"><i></i>Online e presencial</span>
+          <span class="prova"><i></i>Manhã, tarde e noite</span>
+          <span class="prova"><i></i>Jardim Alterosa, Betim/MG</span>
+        </div>
+      </div>
+      <div class="hero-logo reveal">
+        <div class="moldura"><img src="logo-friends.svg" alt="Friends Escola de Idiomas e Formação Profissional"></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="faixa">
+    <div class="wrap">
+      <span><b>Inglês</b> focado em conversação</span>
+      <span><b>Informática</b> do básico ao avançado</span>
+      <span>Adultos, crianças e adolescentes</span>
+    </div>
+  </div>
+
+  <section id="para-voce">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="eyebrow">Para você</span>
+        <h2>Aprender bem não precisa ser complicado</h2>
+        <p>Seja para destravar o inglês, preparar seu filho ou ganhar segurança no computador, a Friends tem um caminho para você.</p>
+      </div>
+      <div class="cards3 reveal-grupo">
+        <article class="card">
+          <div class="num">1</div>
+          <h3>Você entende, mas não fala?</h3>
+          <p>O inglês da Friends é focado em conversação, para você sair da teoria e ganhar confiança para falar no dia a dia.</p>
+        </article>
+        <article class="card">
+          <div class="num">2</div>
+          <h3>Seu filho precisa de um começo?</h3>
+          <p>Turmas para crianças e adolescentes, com aulas dinâmicas que mantêm o interesse e constroem a base desde cedo.</p>
+        </article>
+        <article class="card">
+          <div class="num">3</div>
+          <h3>O computador trava seu trabalho?</h3>
+          <p>Informática do básico ao avançado, pensada para o mercado de trabalho, para você usar a tecnologia a seu favor.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="cursos" id="cursos">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="eyebrow">Cursos</span>
+        <h2>Dois cursos, um objetivo: seu futuro</h2>
+        <p>Escolha o curso, o turno e o formato. As matrículas estão abertas e a equipe responde pelo WhatsApp.</p>
+      </div>
+      <div class="curso-grid reveal-grupo">
+        <article class="curso ingles">
+          <span class="tag">Inglês</span>
+          <h3>Inglês focado em conversação</h3>
+          <p>Para adultos, crianças e adolescentes que querem falar inglês com naturalidade, e não só decorar regras.</p>
+          <ul>
+            <li>Conversação como foco principal</li>
+            <li>Adultos, crianças e adolescentes</li>
+            <li>Aulas online ou presenciais</li>
+            <li>Turnos da manhã, tarde e noite</li>
+          </ul>
+          <a class="btn" href="https://wa.me/5531988499314?text=Ol%C3%A1!%20Tenho%20interesse%20no%20curso%20de%20ingl%C3%AAs%20da%20Friends." target="_blank" rel="noopener">Quero inglês</a>
+        </article>
+        <article class="curso info">
+          <span class="tag">Informática</span>
+          <h3>Informática para o mercado de trabalho</h3>
+          <p>Do básico ao avançado, para você dominar o computador e se destacar na hora de buscar ou crescer no emprego.</p>
+          <ul>
+            <li>Do nível básico ao avançado</li>
+            <li>Voltado ao mercado de trabalho</li>
+            <li>Aulas online ou presenciais</li>
+            <li>Turnos da manhã, tarde e noite</li>
+          </ul>
+          <a class="btn" href="https://wa.me/5531988499314?text=Ol%C3%A1!%20Tenho%20interesse%20no%20curso%20de%20inform%C3%A1tica%20da%20Friends." target="_blank" rel="noopener">Quero informática</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="como-funciona">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="eyebrow">Como funciona</span>
+        <h2>Matrícula simples, em 3 passos</h2>
+        <p>Sem burocracia: você chama no WhatsApp, escolhe o melhor horário e já garante sua vaga.</p>
+      </div>
+      <div class="passos reveal-grupo">
+        <article class="passo">
+          <div class="n">01</div>
+          <h3>Chame no WhatsApp</h3>
+          <p>Conte qual curso você procura, para quem é e qual turno prefere. A equipe responde e tira suas dúvidas.</p>
+        </article>
+        <article class="passo">
+          <div class="n">02</div>
+          <h3>Escolha turno e formato</h3>
+          <p>Manhã, tarde ou noite, online ou presencial na escola, no Jardim Alterosa, em Betim.</p>
+        </article>
+        <article class="passo">
+          <div class="n">03</div>
+          <h3>Comece a aprender</h3>
+          <p>Com a matrícula feita, é só começar: aulas dinâmicas e eficientes para você evoluir semana a semana.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="sobre" id="sobre">
+    <div class="wrap sobre-grid">
+      <div class="sobre-logo reveal"><img src="logo-friends.svg" alt="Friends Escola de Idiomas e Formação Profissional"></div>
+      <div class="reveal">
+        <span class="eyebrow">A escola</span>
+        <h2 style="font-size:clamp(1.8rem,3.6vw,2.5rem);font-weight:800;margin:14px 0 12px">Friends: idiomas e formação profissional em Betim</h2>
+        <p style="color:var(--suave)">A Friends Escola de Idiomas e Formação Profissional fica no Jardim Alterosa, em Betim/MG, e recebe alunos de todas as idades, presencialmente ou online.</p>
+        <ul class="checklist">
+          <li>Aulas dinâmicas e eficientes</li>
+          <li>Inglês focado em conversação</li>
+          <li>Informática do básico ao avançado</li>
+          <li>Horários de manhã, tarde e noite</li>
+          <li>Matrículas abertas</li>
+        </ul>
+        <a class="btn btn-vermelho" href="https://wa.me/5531988499314?text=Ol%C3%A1!%20Quero%20conhecer%20melhor%20a%20Friends." target="_blank" rel="noopener">Conversar com a escola</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="dif">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="eyebrow">Diferenciais</span>
+        <h2>Por que estudar na Friends</h2>
+        <p>Flexibilidade de verdade para encaixar o estudo na sua vida, sem abrir mão da qualidade.</p>
+      </div>
+      <div class="dif-grid reveal-grupo">
+        <article class="dif-item">
+          <h3>Online ou presencial</h3>
+          <p>Você escolhe onde aprender: na escola, em Betim, ou de onde estiver.</p>
+        </article>
+        <article class="dif-item">
+          <h3>Três turnos</h3>
+          <p>Manhã, tarde e noite, para estudar antes do trabalho, depois da escola ou no seu ritmo.</p>
+        </article>
+        <article class="dif-item">
+          <h3>Para todas as idades</h3>
+          <p>Crianças, adolescentes e adultos aprendendo no nível certo para cada fase.</p>
+        </article>
+        <article class="dif-item">
+          <h3>Foco em resultado</h3>
+          <p>Conversação no inglês e prática no computador: o que você aprende, você usa.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="contato">
+    <div class="wrap contato-grid">
+      <div class="reveal">
+        <span class="eyebrow">Contato</span>
+        <h2 style="font-size:clamp(1.8rem,3.6vw,2.5rem);font-weight:800;margin:14px 0 12px">Garanta sua vaga</h2>
+        <p style="color:var(--suave)">Preencha ao lado ou chame direto no WhatsApp. A equipe da Friends responde com os detalhes da matrícula.</p>
+        <div class="info-lista">
+          <div class="info-item">
+            <div class="ic">💬</div>
+            <div><strong>WhatsApp</strong><span><a href="https://wa.me/5531988499314?text=Ol%C3%A1!%20Quero%20saber%20mais%20sobre%20a%20Friends." target="_blank" rel="noopener">(31) 98849-9314</a></span></div>
+          </div>
+          <div class="info-item">
+            <div class="ic">📞</div>
+            <div><strong>Telefone</strong><span><a href="tel:+5531980166631">(31) 98016-6631</a></span></div>
+          </div>
+          <div class="info-item">
+            <div class="ic">📍</div>
+            <div><strong>Endereço</strong><span>R. Marquês de Pombal, 620, Jardim Alterosa, Betim/MG, 32670-706</span></div>
+          </div>
+          <div class="info-item">
+            <div class="ic">🕐</div>
+            <div><strong>Turnos</strong><span>Manhã, tarde e noite, online e presencial</span></div>
+          </div>
+          <div class="info-item">
+            <div class="ic">📷</div>
+            <div><strong>Instagram</strong><span><a href="https://www.instagram.com/friendsbetim" target="_blank" rel="noopener">@friendsbetim</a></span></div>
+          </div>
+        </div>
+      </div>
+      <form id="formMatricula" class="reveal" novalidate>
+        <h3>Quero me matricular</h3>
+        <p class="form-sub">Preencha e envie: sua mensagem chega organizada no WhatsApp da escola.</p>
+        <div class="campo">
+          <label for="fNome">Seu nome</label>
+          <input id="fNome" type="text" placeholder="Como podemos te chamar?" autocomplete="name">
+        </div>
+        <div class="duo">
+          <div class="campo">
+            <label for="fCurso">Curso</label>
+            <select id="fCurso">
+              <option value="Inglês">Inglês</option>
+              <option value="Informática">Informática</option>
+              <option value="Inglês e Informática">Inglês e Informática</option>
+            </select>
+          </div>
+          <div class="campo" id="campoFaixa">
+            <label for="fFaixa">Para quem é o inglês?</label>
+            <select id="fFaixa">
+              <option value="Adulto">Adulto</option>
+              <option value="Criança">Criança</option>
+              <option value="Adolescente">Adolescente</option>
+            </select>
+          </div>
+        </div>
+        <div class="duo">
+          <div class="campo">
+            <label for="fTurno">Turno preferido</label>
+            <select id="fTurno">
+              <option value="Manhã">Manhã</option>
+              <option value="Tarde">Tarde</option>
+              <option value="Noite">Noite</option>
+              <option value="Ainda não sei">Ainda não sei</option>
+            </select>
+          </div>
+          <div class="campo">
+            <label for="fFormato">Formato</label>
+            <select id="fFormato">
+              <option value="Presencial">Presencial</option>
+              <option value="Online">Online</option>
+              <option value="Ainda não sei">Ainda não sei</option>
+            </select>
+          </div>
+        </div>
+        <div class="campo">
+          <label for="fMensagem">Mensagem (opcional)</label>
+          <textarea id="fMensagem" placeholder="Alguma dúvida ou detalhe que você queira contar?"></textarea>
+        </div>
+        <button class="btn btn-wpp" type="submit">Enviar pelo WhatsApp</button>
+        <p class="form-nota">Ao enviar, o WhatsApp abre com sua mensagem pronta. É só confirmar o envio.</p>
+      </form>
+    </div>
+  </section>
+
+  <div class="cta-final">
+    <div class="wrap reveal">
+      <h2>Matrículas abertas. Seu próximo passo começa agora.</h2>
+      <p>Chame a Friends no WhatsApp e descubra a turma ideal para você ou para o seu filho.</p>
+      <a class="btn btn-wpp" href="https://wa.me/5531988499314?text=Ol%C3%A1!%20Quero%20fazer%20minha%20matr%C3%ADcula%20na%20Friends." target="_blank" rel="noopener">Falar com a Friends agora</a>
+    </div>
+  </div>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div><strong>FRIENDS</strong> Escola de Idiomas e Formação Profissional · Betim/MG</div>
+    <div>R. Marquês de Pombal, 620, Jardim Alterosa · <a href="https://wa.me/5531988499314" target="_blank" rel="noopener">(31) 98849-9314</a> · <a href="tel:+5531980166631">(31) 98016-6631</a></div>
+  </div>
+</footer>
+
+<a class="float-wpp" href="https://wa.me/5531988499314?text=Ol%C3%A1!%20Quero%20saber%20mais%20sobre%20os%20cursos%20da%20Friends." target="_blank" rel="noopener" aria-label="Falar no WhatsApp">💬 WhatsApp</a>
+
+<script>
+document.documentElement.classList.add('js');
+(function(){
+  var btn=document.getElementById('menuBtn'),nav=document.getElementById('menuNav');
+  btn.addEventListener('click',function(){
+    var aberto=nav.classList.toggle('aberto');
+    btn.setAttribute('aria-expanded',aberto?'true':'false');
+  });
+  nav.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){nav.classList.remove('aberto');btn.setAttribute('aria-expanded','false')})});
+})();
+(function(){
+  var alvos=document.querySelectorAll('.reveal,.reveal-grupo');
+  if(!('IntersectionObserver' in window)||window.matchMedia('(prefers-reduced-motion: reduce)').matches){
+    alvos.forEach(function(el){el.classList.add('visivel')});
+    return;
+  }
+  var io=new IntersectionObserver(function(entradas){
+    entradas.forEach(function(e){
+      if(e.isIntersecting){e.target.classList.add('visivel');io.unobserve(e.target)}
+    });
+  },{threshold:.15,rootMargin:'0px 0px -40px 0px'});
+  alvos.forEach(function(el){io.observe(el)});
+  setTimeout(function(){alvos.forEach(function(el){el.classList.add('visivel')})},3500);
+})();
+(function(){
+  var curso=document.getElementById('fCurso'),campoFaixa=document.getElementById('campoFaixa');
+  function ajustarFaixa(){
+    campoFaixa.style.display=(curso.value==='Informática')?'none':'block';
+  }
+  curso.addEventListener('change',ajustarFaixa);
+  ajustarFaixa();
+  document.getElementById('formMatricula').addEventListener('submit',function(ev){
+    ev.preventDefault();
+    var nome=document.getElementById('fNome').value.trim();
+    var faixa=document.getElementById('fFaixa').value;
+    var turno=document.getElementById('fTurno').value;
+    var formato=document.getElementById('fFormato').value;
+    var mensagem=document.getElementById('fMensagem').value.trim();
+    var linhas=['Olá! Quero me matricular na Friends.'];
+    if(nome)linhas.push('Nome: '+nome);
+    linhas.push('Curso: '+curso.value);
+    if(curso.value!=='Informática')linhas.push('Inglês para: '+faixa);
+    linhas.push('Turno preferido: '+turno);
+    linhas.push('Formato: '+formato);
+    if(mensagem)linhas.push('Mensagem: '+mensagem);
+    var url='https://wa.me/5531988499314?text='+encodeURIComponent(linhas.join('\n'));
+    window.open(url,'_blank');
+  });
+})();
+</script>
+</body>
+</html>
